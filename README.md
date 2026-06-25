@@ -1,1 +1,1 @@
-# Github-Profile-Finder
+#GitHub Profile Finder 
